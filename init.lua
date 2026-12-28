@@ -1038,3 +1038,19 @@ end
 
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
+
+-- File Explorer
+
+vim.pack.add { gh 'nvim-tree/nvim-tree.lua' }
+
+require('nvim-tree').setup {
+  view = {
+    side = 'right',
+    width = 30,
+  },
+}
+
+
+vim.keymap.set('n', '<leader>e', '<cmd>NvimTreeToggle<CR>', {
+  desc = 'Toggle file explorer',
+})
